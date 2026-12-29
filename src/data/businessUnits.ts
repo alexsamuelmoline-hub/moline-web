@@ -196,13 +196,14 @@ export const businessUnits: BusinessUnit[] = [
     description:
       'Mecánica liviana y pesada: mantenimiento preventivo y correctivo de flotas de vehículos livianos, utilitarios y camiones para empresas de servicios, transporte y Oil & Gas. Planes por kilometraje u horas de uso para mantener la flota operativa.',
     longDescription:
-      'Nos ocupamos del mantenimiento mecánico de flotas de vehículos livianos, utilitarios y camiones, con planes preventivos por kilometraje u horas de uso y reparaciones correctivas para reducir el tiempo fuera de servicio. Combinamos la mecánica con nuestra experiencia en electricidad y electromecánica para resolver fallas eléctricas y de motor con diagnóstico preciso. Atendemos empresas de servicios, transporte y Oil & Gas en Neuquén y Vaca Muerta, con registro de cada intervención para el control de la flota.',
+      'Nos ocupamos del mantenimiento mecánico de flotas de vehículos livianos, utilitarios y camiones, con planes preventivos por kilometraje u horas de uso y reparaciones correctivas para reducir el tiempo fuera de servicio. Combinamos la mecánica con nuestra experiencia en electricidad, electromecánica y climatización para resolver fallas eléctricas, de motor y de aire acondicionado con diagnóstico preciso. Atendemos empresas de servicios, transporte y Oil & Gas en Neuquén y Vaca Muerta, con registro de cada intervención para el control de la flota.',
     services: [
       'Mecánica liviana y pesada',
       'Planes de mantenimiento preventivo por kilometraje u horas',
       'Service de motor: aceite, filtros y fluidos',
       'Frenos, suspensión y tren delantero',
       'Electricidad del automotor y diagnóstico electrónico',
+      'Climatización vehicular: aire acondicionado y calefacción de vehículos, camiones y cabinas (carga de gas, fugas y compresores)',
       'Reparaciones correctivas de vehículos livianos y camiones',
       'Registro de intervenciones por unidad de la flota',
     ],
