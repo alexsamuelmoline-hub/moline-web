@@ -1,4 +1,5 @@
 import Hero from '@/components/Hero';
+import AboutSection from '@/components/AboutSection';
 import PartnersBanner from '@/components/PartnersBanner';
 import BusinessUnitsGrid from '@/components/BusinessUnitsGrid';
 import HvacCalculator from '@/components/HvacCalculator';
@@ -16,6 +17,7 @@ export default function HomePage({
   return (
     <main>
       <Hero onNavigate={onNavigate} />
+      <AboutSection />
       <BusinessUnitsGrid onNavigateUnit={onNavigateUnit} onNavigate={onNavigate} />
       <HvacCalculator />
       <PartnersBanner />

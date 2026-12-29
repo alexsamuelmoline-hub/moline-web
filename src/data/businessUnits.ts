@@ -194,6 +194,7 @@ export const WHATSAPP_GENERAL =
 
 export const NAV_LINKS = [
   { label: 'Inicio', href: '#inicio' },
+  { label: 'Nosotros', href: '#nosotros' },
   { label: 'Unidades de Negocio', href: '#unidades' },
   { label: 'Servicios', href: '#servicios' },
   { label: 'Calculador HVAC', href: '#calculadora' },
