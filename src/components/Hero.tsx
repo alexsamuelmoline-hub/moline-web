@@ -65,7 +65,7 @@ export default function Hero({ onNavigate }: HeroProps) {
               className="group inline-flex items-center justify-center gap-2 rounded-full border-2 border-white/20 bg-white/5 px-7 py-3.5 text-base font-semibold text-white backdrop-blur-sm transition-all hover:border-white/40 hover:bg-white/10"
             >
               <MessageCircle className="h-5 w-5 text-green-400" />
-              Hablar con un Ingeniero
+              Hablar con un Asesor
             </a>
           </div>
 
