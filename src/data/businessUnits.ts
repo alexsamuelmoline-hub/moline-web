@@ -167,9 +167,9 @@ export const businessUnits: BusinessUnit[] = [
     shortTitle: 'Construcción',
     tagline: 'Estructuras metálicas, aislación térmica y mantenimiento civil',
     description:
-      'En alianza con Pintegralco y Hernán Parada: montaje de estructuras metálicas, envolventes e aislación térmica, pintura profesional, redes de agua/gas, cartelería corporativa y mantenimiento hotelero/industrial.',
+      'En alianza con Hernán Parada: montaje de estructuras metálicas, envolventes e aislación térmica, pintura profesional, redes de agua/gas, cartelería corporativa y mantenimiento hotelero/industrial.',
     longDescription:
-      'En alianza estratégica con Pintegralco S.R.L. y Hernán Parada, cubrimos la obra civil e infraestructura de todo tipo de escala. Realizamos montaje de estructuras metálicas, envolventes e aislación térmica de alta performance, pintura profesional industrial, redes de agua y gas, cartelería corporativa y mantenimiento integral hotelero e industrial. Esta división complementa el portfolio electromecánico con soluciones constructivas llave en mano.',
+      'En alianza estratégica con Hernán Parada, cubrimos la obra civil e infraestructura de todo tipo de escala. Realizamos montaje de estructuras metálicas, envolventes e aislación térmica de alta performance, pintura profesional industrial, redes de agua y gas, cartelería corporativa y mantenimiento integral hotelero e industrial. Esta división complementa el portfolio electromecánico con soluciones constructivas llave en mano.',
     services: [
       'Montaje de estructuras metálicas',
       'Envolventes e aislación térmica de alta performance',
@@ -178,8 +178,7 @@ export const businessUnits: BusinessUnit[] = [
       'Cartelería corporativa',
       'Mantenimiento hotelero e industrial',
     ],
-    partner: 'Pintegralco S.R.L. y Hernán Parada',
-    partnerUrl: 'https://www.pintegralco.com.ar',
+    partner: 'Hernán Parada',
     partnerNote: 'Hernán Parada: Web en desarrollo',
     whatsappUrl:
       'https://wa.me/5492995809928?text=Hola%20Molin%C3%A9%20Electromec%C3%A1nica,%20quiero%20consultar%20por%20Obras%20de%20Construcci%C3%B3n%20e%20Infraestructura.',

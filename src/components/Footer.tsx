@@ -13,11 +13,7 @@ export default function Footer({ onNavigate }: FooterProps) {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-lg ring-2 ring-brand-copper/40">
-                <span className="font-display text-xl font-bold text-brand-blue">
-                  m.
-                </span>
-              </div>
+              <img src="/images/logo-moline.webp" alt="Logo Moliné Electromecánica" className="h-14 w-14 rounded-xl shadow-lg ring-2 ring-brand-copper/40 transition-all group-hover:ring-brand-copper" />
               <div>
                 <span className="block font-display text-lg font-bold">
                   Moliné Electromecánica
@@ -91,17 +87,6 @@ export default function Footer({ onNavigate }: FooterProps) {
                   className="inline-flex items-center gap-2 text-white/70 transition-colors hover:text-white"
                 >
                   BGH Eco Smart
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.pintegralco.com.ar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-white/70 transition-colors hover:text-white"
-                >
-                  Pintegralco S.R.L.
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </li>

@@ -40,11 +40,7 @@ export default function Header({ onNavigate }: HeaderProps) {
             onClick={() => onNavigate('home')}
             className="flex items-center gap-3 group transition-transform hover:scale-105"
           >
-            <div className="relative flex h-12 w-12 items-center justify-center rounded-full bg-white shadow-lg ring-2 ring-brand-copper/40 transition-all group-hover:ring-brand-copper">
-              <span className="font-display text-xl font-bold text-brand-blue">
-                m.
-              </span>
-            </div>
+            <img src="/images/logo-moline.webp" alt="Logo Moliné Electromecánica" className="h-14 w-14 rounded-xl shadow-lg ring-2 ring-brand-copper/40 transition-all group-hover:ring-brand-copper" />
             <div className="text-left">
               <span className="block font-display text-lg font-bold leading-tight text-white">
                 Moliné

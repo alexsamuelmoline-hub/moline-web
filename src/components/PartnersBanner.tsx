@@ -8,12 +8,6 @@ const partners = [
     status: 'available' as const,
   },
   {
-    name: 'Pintegralco S.R.L.',
-    url: 'https://www.pintegralco.com.ar',
-    description: 'Alianza en construcción civil e infraestructura',
-    status: 'available' as const,
-  },
-  {
     name: 'Hernán Parada',
     url: '',
     description: 'Mantenimiento civil, envolventes e aislación térmica',
@@ -38,7 +32,7 @@ export default function PartnersBanner() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
+        <div className="mx-auto mt-12 grid max-w-4xl gap-6 md:grid-cols-2">
           {partners.map((partner, idx) => (
             <div
               key={idx}
