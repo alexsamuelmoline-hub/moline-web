@@ -66,15 +66,6 @@ export default function Footer({ onNavigate }: FooterProps) {
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="h-5 w-5 shrink-0 text-brand-copper" />
-                <a
-                  href="tel:+5492994636455"
-                  className="transition-colors hover:text-white"
-                >
-                  +54 9 299 4 63 64 55
-                </a>
-              </li>
-              <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 shrink-0 text-brand-copper" />
                 <a
                   href="mailto:contacto@moline.com.ar"
