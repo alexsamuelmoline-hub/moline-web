@@ -3,6 +3,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HomePage from '@/pages/HomePage';
 import BusinessUnitPage from '@/pages/BusinessUnitPage';
+import { businessUnits } from '@/data/businessUnits';
 
 type Route =
   | { page: 'home' }
@@ -12,7 +13,7 @@ function parseHash(): Route {
   const hash = window.location.hash;
   if (hash.startsWith('#/unidad/')) {
     const id = parseInt(hash.replace('#/unidad/', ''));
-    if (id >= 1 && id <= 6) {
+    if (businessUnits.some((u) => u.id === id)) {
       return { page: 'unit', unitId: id };
     }
   }
