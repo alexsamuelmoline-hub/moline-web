@@ -85,12 +85,12 @@ export default function Footer({ onNavigate }: FooterProps) {
             <ul className="mt-4 space-y-3 text-sm">
               <li>
                 <a
-                  href="https://bghcloudtech.com"
+                  href="https://ecosmart.bgh.com.ar/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-white/70 transition-colors hover:text-white"
                 >
-                  BGH Cloud Tech
+                  BGH Eco Smart
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </li>

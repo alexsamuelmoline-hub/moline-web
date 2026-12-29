@@ -2,8 +2,8 @@ import { ExternalLink, Building2, AlertCircle } from 'lucide-react';
 
 const partners = [
   {
-    name: 'BGH Tech Solutions',
-    url: 'https://bghcloudtech.com',
+    name: 'BGH Eco Smart',
+    url: 'https://ecosmart.bgh.com.ar/',
     description: 'Partner estratégico en climatización, energía solar e IoT',
     status: 'available' as const,
   },

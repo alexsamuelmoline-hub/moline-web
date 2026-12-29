@@ -70,8 +70,8 @@ export const businessUnits: BusinessUnit[] = [
       'Climatización solar de piscinas',
       'Auditorías y optimización de eficiencia energética',
     ],
-    partner: 'BGH Tech Solutions',
-    partnerUrl: 'https://bghcloudtech.com',
+    partner: 'BGH Eco Smart',
+    partnerUrl: 'https://ecosmart.bgh.com.ar/',
     whatsappUrl:
       'https://wa.me/5492995809928?text=Hola%20Molin%C3%A9%20Electromec%C3%A1nica,%20quiero%20consultar%20por%20Energ%C3%ADa%20Solar%20y%20BESS.',
     image:
@@ -98,8 +98,8 @@ export const businessUnits: BusinessUnit[] = [
       'Detección de fugas de gas refrigerante',
       'Asistencia técnica hotelera e industrial',
     ],
-    partner: 'BGH Tech Solutions',
-    partnerUrl: 'https://bghcloudtech.com',
+    partner: 'BGH Eco Smart',
+    partnerUrl: 'https://ecosmart.bgh.com.ar/',
     whatsappUrl:
       'https://wa.me/5492995809928?text=Hola%20Molin%C3%A9%20Electromec%C3%A1nica,%20quiero%20consultar%20por%20sistemas%20de%20Climatizaci%C3%B3n%20HVAC.',
     image:
@@ -114,9 +114,9 @@ export const businessUnits: BusinessUnit[] = [
     shortTitle: 'Automatización IoT',
     tagline: 'Telemetría en tiempo real, inmótica y tableros inteligentes',
     description:
-      'Telemetría y monitoreo de redes y activos en tiempo real (vibración, temperatura, desbalances), inmótica para campamentos en Vaca Muerta, tableros inteligentes y ahorro energético automatizado. Partner Oficial BGH Tech Solutions.',
+      'Telemetría y monitoreo de redes y activos en tiempo real (vibración, temperatura, desbalances), inmótica para campamentos en Vaca Muerta, tableros inteligentes y ahorro energético automatizado. Partner Oficial BGH Eco Smart.',
     longDescription:
-      'Como Partner Oficial de BGH Tech Solutions, implementamos soluciones de automatización y control basadas en IoT para la industria Oil & Gas y campamentos en Vaca Muerta. Realizamos telemetría y monitoreo de redes y activos críticos en tiempo real: vibración, temperatura, desbalances eléctricos y consumo energético. Desarrollamos inmótica para campamentos, tableros inteligentes con comunicación remota y sistemas de ahorro energético automatizado que reducen costos operativos de forma medible.',
+      'Como Partner Oficial de BGH Eco Smart, implementamos soluciones de automatización y control basadas en IoT para la industria Oil & Gas y campamentos en Vaca Muerta. Realizamos telemetría y monitoreo de redes y activos críticos en tiempo real: vibración, temperatura, desbalances eléctricos y consumo energético. Desarrollamos inmótica para campamentos, tableros inteligentes con comunicación remota y sistemas de ahorro energético automatizado que reducen costos operativos de forma medible.',
     services: [
       'Telemetría y monitoreo de redes/activos en tiempo real',
       'Sensores de vibración, temperatura y desbalances',
@@ -125,8 +125,8 @@ export const businessUnits: BusinessUnit[] = [
       'Ahorro energético automatizado',
       'Dashboards de control y reportes operativos',
     ],
-    partner: 'BGH Tech Solutions',
-    partnerUrl: 'https://bghcloudtech.com',
+    partner: 'BGH Eco Smart',
+    partnerUrl: 'https://ecosmart.bgh.com.ar/',
     whatsappUrl:
       'https://wa.me/5492995809928?text=Hola%20Molin%C3%A9%20Electromec%C3%A1nica,%20quiero%20consultar%20por%20soluciones%20de%20Automatizaci%C3%B3n%20e%20IoT.',
     image:
