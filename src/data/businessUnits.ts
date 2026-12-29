@@ -104,7 +104,7 @@ export const businessUnits: BusinessUnit[] = [
     whatsappUrl:
       'https://wa.me/5492995809928?text=Hola%20Molin%C3%A9%20Electromec%C3%A1nica,%20quiero%20consultar%20por%20sistemas%20de%20Climatizaci%C3%B3n%20HVAC.',
     image:
-      'https://images.pexels.com/photos/32032996/pexels-photo-32032996.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+      '/images/unidad-climatizacion-bgh.webp',
     icon: Wind,
     accentColor: 'from-sky-500 to-cyan-500',
   },
