@@ -1,4 +1,4 @@
-import { ArrowRight, MessageCircle, Award, Building2, Zap, Clock } from 'lucide-react';
+import { ArrowRight, MessageCircle, Award, Layers, MapPin, Factory, Clock, BadgeCheck } from 'lucide-react';
 import { WHATSAPP_GENERAL } from '@/data/businessUnits';
 
 interface HeroProps {
@@ -6,10 +6,10 @@ interface HeroProps {
 }
 
 const metrics = [
-  { icon: Award, value: '+40', label: 'Años de Experiencia' },
-  { icon: Building2, value: '+15.000', label: 'm² Intervenidos' },
-  { icon: Zap, value: '+5.000', label: 'HP Instalados' },
-  { icon: Clock, value: '24/7', label: 'Respuesta Operativa Inmediata' },
+  { icon: Layers, value: '7', label: 'Unidades de Negocio' },
+  { icon: MapPin, value: '200 km', label: 'Cobertura desde Neuquén' },
+  { icon: Clock, value: '24/7', label: 'Respuesta Operativa' },
+  { icon: Factory, value: 'Vaca Muerta', label: 'Experiencia en Oil & Gas' },
 ];
 
 export default function Hero({ onNavigate }: HeroProps) {
@@ -18,7 +18,15 @@ export default function Hero({ onNavigate }: HeroProps) {
       id="inicio"
       className="relative min-h-screen overflow-hidden bg-hero-gradient pt-20"
     >
-      {/* INCLUIR IMAGEN DE FONDO AQUÍ: /public/images/hero-patagonia.jpg */}
+      {/* Hero photo (right side on desktop, soft background on mobile) */}
+      <div className="absolute inset-y-0 right-0 w-full lg:w-[55%]">
+        <img
+          src="/images/hero-patagonia.webp"
+          alt="Técnico de Moliné Electromecánica en mantenimiento de un equipo rooftop en la Patagonia"
+          className="h-full w-full object-cover opacity-20 lg:opacity-100"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-brand-blue via-brand-blue/60 to-transparent" />
+      </div>
       <div className="absolute inset-0 bg-grid-pattern opacity-30" />
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-brand-blue/20 to-brand-blue" />
 
@@ -32,21 +40,21 @@ export default function Hero({ onNavigate }: HeroProps) {
           <div className="animate-fade-in-down inline-flex w-fit items-center gap-2 rounded-full border border-brand-copper/30 bg-brand-copper/10 px-4 py-2 backdrop-blur-sm">
             <Award className="h-4 w-4 text-brand-copper" />
             <span className="text-sm font-medium text-brand-copper">
-              +40 Años de Trayectoria en Ingeniería e Instalaciones Industriales
+              Soluciones Electromecánicas Integrales
             </span>
           </div>
 
           {/* Title */}
-          <h1 className="mt-6 max-w-4xl font-display text-4xl font-bold leading-tight text-white text-balance animate-fade-in-up sm:text-5xl lg:text-6xl">
-            Ingeniería, Climatización y Soluciones Electromecánicas en la{' '}
+          <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-tight text-white text-balance animate-fade-in-up sm:text-5xl lg:text-6xl">
+            Climatización, Energía y Mantenimiento Electromecánico en la{' '}
             <span className="text-brand-copper">Patagonia</span>
           </h1>
 
           {/* Subtitle */}
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70 animate-fade-in-up">
-            Continuidad operativa, automatización IoT, energía solar y obras de
-            infraestructura para la industria Oil &amp; Gas, hotelería, seguros
-            y sector residencial.
+            Climatización, electromecánica, energía solar, automatización y
+            mecánica liviana y pesada de flotas para Oil &amp; Gas, comercios,
+            hoteles y hogares.
           </p>
 
           {/* CTAs */}
@@ -68,6 +76,17 @@ export default function Hero({ onNavigate }: HeroProps) {
               Hablar con un Asesor
             </a>
           </div>
+
+          {/* Partner line */}
+          <a
+            href="https://ecosmart.bgh.com.ar/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-medium text-white/70 transition-colors hover:text-white"
+          >
+            <BadgeCheck className="h-4 w-4 text-brand-copper" />
+            Partner Oficial BGH Eco Smart
+          </a>
 
           {/* Metrics Grid */}
           <div className="mt-16 grid grid-cols-2 gap-4 animate-fade-in-up lg:grid-cols-4">

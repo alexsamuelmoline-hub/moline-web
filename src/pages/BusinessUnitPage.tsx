@@ -8,6 +8,7 @@ import {
   Building2,
 } from 'lucide-react';
 import { businessUnits } from '@/data/businessUnits';
+import { bghProductsByUnit } from '@/data/bghProducts';
 
 interface BusinessUnitPageProps {
   unitId: number;
@@ -19,6 +20,7 @@ export default function BusinessUnitPage({
   onNavigateHome,
 }: BusinessUnitPageProps) {
   const unit = businessUnits.find((u) => u.id === unitId);
+  const productGroups = bghProductsByUnit[unitId] ?? [];
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -115,6 +117,70 @@ export default function BusinessUnitPage({
                 </div>
               ))}
             </div>
+
+            {/* BGH Eco Smart products */}
+            {productGroups.length > 0 && (
+              <div className="mt-12">
+                <h3 className="font-display text-xl font-bold text-brand-slate">
+                  Productos BGH Eco Smart
+                </h3>
+                <p className="mt-2 text-sm text-brand-slate/60">
+                  Como Partner Oficial, asesoramos, proveemos e instalamos la línea completa. Consultanos por el modelo que necesitás.
+                </p>
+                {productGroups.map((group) => (
+                  <div key={group.title} className="mt-8">
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-brand-copper">
+                      {group.title}
+                    </h4>
+                    <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                      {group.products.map((product) => (
+                        <div
+                          key={product.name}
+                          className="flex flex-col overflow-hidden rounded-2xl border border-brand-slate/10 bg-white shadow-sm transition-all hover:border-brand-copper/30 hover:shadow-md"
+                        >
+                          <div className="flex h-40 items-center justify-center bg-white p-4">
+                            <img
+                              src={product.image}
+                              alt={product.name}
+                              loading="lazy"
+                              className="max-h-full max-w-full object-contain"
+                            />
+                          </div>
+                          <div className="flex flex-1 flex-col border-t border-brand-slate/10 p-4">
+                            <span className="font-display text-base font-bold text-brand-slate">
+                              {product.name}
+                            </span>
+                            <span className="mt-1 flex-1 text-sm leading-relaxed text-brand-slate/60">
+                              {product.description}
+                            </span>
+                            <div className="mt-4 flex items-center gap-3">
+                              <a
+                                href={`https://wa.me/5492995809928?text=${encodeURIComponent(`Hola Moliné Electromecánica, quiero consultar por ${product.name} de BGH Eco Smart.`)}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 rounded-full bg-green-500 px-4 py-2 text-xs font-semibold text-white transition-all hover:bg-green-600"
+                              >
+                                <MessageCircle className="h-3.5 w-3.5" />
+                                Consultar
+                              </a>
+                              <a
+                                href={product.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 text-xs font-semibold text-brand-blue hover:text-brand-copper"
+                              >
+                                Ficha técnica
+                                <ExternalLink className="h-3 w-3" />
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
 
             {/* WhatsApp CTA */}
             <div className="mt-10">
