@@ -4,53 +4,97 @@ import Footer from '@/components/Footer';
 import HomePage from '@/pages/HomePage';
 import BusinessUnitPage from '@/pages/BusinessUnitPage';
 import { businessUnits } from '@/data/businessUnits';
+import { SITE_URL, homeSeo, unitSeo } from '@/data/seo';
 
 type Route =
   | { page: 'home' }
   | { page: 'unit'; unitId: number };
 
-function parseHash(): Route {
+function parseLocation(): Route {
+  // Compatibilidad con enlaces viejos: #/unidad/3 -> /unidad/climatizacion-hvac
   const hash = window.location.hash;
   if (hash.startsWith('#/unidad/')) {
     const id = parseInt(hash.replace('#/unidad/', ''));
-    if (businessUnits.some((u) => u.id === id)) {
-      return { page: 'unit', unitId: id };
+    const unit = businessUnits.find((u) => u.id === id);
+    if (unit) {
+      window.history.replaceState(null, '', `/unidad/${unit.slug}`);
+      return { page: 'unit', unitId: unit.id };
     }
+  }
+  const m = window.location.pathname.match(/^\/unidad\/([^/]+)\/?$/);
+  if (m) {
+    const key = decodeURIComponent(m[1]);
+    const unit = businessUnits.find((u) => u.slug === key || String(u.id) === key);
+    if (unit) return { page: 'unit', unitId: unit.id };
   }
   return { page: 'home' };
 }
 
+function setMeta(selector: string, attr: string, value: string) {
+  const el = document.head.querySelector(selector);
+  if (el) el.setAttribute(attr, value);
+}
+
+function applySeo(route: Route) {
+  let title = homeSeo.title;
+  let description = homeSeo.description;
+  let url = `${SITE_URL}/`;
+  if (route.page === 'unit') {
+    const unit = businessUnits.find((u) => u.id === route.unitId);
+    if (unit && unitSeo[unit.slug]) {
+      title = unitSeo[unit.slug].title;
+      description = unitSeo[unit.slug].description;
+      url = `${SITE_URL}/unidad/${unit.slug}`;
+    }
+  }
+  document.title = title;
+  setMeta('meta[name="description"]', 'content', description);
+  setMeta('meta[property="og:title"]', 'content', title);
+  setMeta('meta[property="og:description"]', 'content', description);
+  setMeta('meta[property="og:url"]', 'content', url);
+  setMeta('link[rel="canonical"]', 'href', url);
+}
+
 export default function App() {
-  const [route, setRoute] = useState<Route>(parseHash());
+  const [route, setRoute] = useState<Route>(parseLocation());
 
   useEffect(() => {
-    const handleHashChange = () => setRoute(parseHash());
-    window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+    const handle = () => setRoute(parseLocation());
+    window.addEventListener('popstate', handle);
+    window.addEventListener('hashchange', handle);
+    return () => {
+      window.removeEventListener('popstate', handle);
+      window.removeEventListener('hashchange', handle);
+    };
   }, []);
 
-  const navigateHome = useCallback((page: 'home', section?: string) => {
+  useEffect(() => {
+    applySeo(route);
+  }, [route]);
+
+  const navigateHome = useCallback((_page: 'home', section?: string) => {
     if (section) {
-      window.location.hash = section;
+      window.history.pushState(null, '', `/${section}`);
       setRoute({ page: 'home' });
       setTimeout(() => {
         const el = document.querySelector(section);
         if (el) el.scrollIntoView({ behavior: 'smooth' });
       }, 100);
     } else {
-      window.location.hash = '';
+      window.history.pushState(null, '', '/');
       setRoute({ page: 'home' });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   }, []);
 
   const navigateUnit = useCallback((unitId: number) => {
-    window.location.hash = `/unidad/${unitId}`;
+    const unit = businessUnits.find((u) => u.id === unitId);
+    window.history.pushState(null, '', `/unidad/${unit ? unit.slug : unitId}`);
     setRoute({ page: 'unit', unitId });
   }, []);
 
   const navigateHomeFromUnit = useCallback(() => {
-    window.location.hash = '';
+    window.history.pushState(null, '', '/');
     setRoute({ page: 'home' });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);

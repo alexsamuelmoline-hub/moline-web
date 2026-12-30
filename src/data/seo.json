@@ -1,0 +1,36 @@
+{
+  "home": {
+    "title": "Moliné Electromecánica | Climatización, Electricidad y Energía Solar en Neuquén",
+    "description": "Empresa electromecánica en Neuquén: climatización y refrigeración (rooftop, split, VRF), instalaciones eléctricas, energía solar, automatización y mantenimiento de flotas. Servicio en Neuquén, Cipolletti, Plottier, Centenario, Allen, General Roca, Añelo y Vaca Muerta."
+  },
+  "units": {
+    "electromecanica": {
+      "title": "Electricista Industrial y Tableros Eléctricos en Neuquén | Moliné Electromecánica",
+      "description": "Instalaciones eléctricas, tableros, transferencias automáticas de grupos electrógenos, medición de puesta a tierra (PAT) y ensayos eléctricos en Neuquén, Cipolletti, Plottier, Añelo y Vaca Muerta."
+    },
+    "energia-solar": {
+      "title": "Energía Solar y Paneles Solares en Neuquén | BESS BGH Eco Smart | Moliné",
+      "description": "Instalación de paneles solares, sistemas on-grid y off-grid, baterías BESS y termotanques solares BGH Eco Smart en Neuquén y Alto Valle de Río Negro."
+    },
+    "climatizacion-hvac": {
+      "title": "Aire Acondicionado, Rooftop y Refrigeración en Neuquén | Moliné Electromecánica",
+      "description": "Instalación y mantenimiento de aire acondicionado split, piso techo, rooftop, VRF y chillers, y refrigeración comercial e industrial en Neuquén, Cipolletti, Plottier, Centenario, Allen y General Roca."
+    },
+    "automatizacion-iot": {
+      "title": "Automatización Industrial, PLC y Telemetría IoT en Neuquén | Moliné",
+      "description": "Automatización y control industrial, telemetría IoT en tiempo real y tableros inteligentes para industria, Oil & Gas y comercios en Neuquén y Vaca Muerta."
+    },
+    "domotica": {
+      "title": "Domótica e Inmótica en Neuquén | Casas y Hoteles Inteligentes | Moliné",
+      "description": "Domótica residencial y comercial, Smart Hotel, control centralizado de climatización e iluminación y ahorro energético en Neuquén y Alto Valle."
+    },
+    "construccion": {
+      "title": "Construcción, Estructuras Metálicas y Mantenimiento Civil en Neuquén | Moliné",
+      "description": "Obras de construcción, estructuras metálicas, techos de chapa, aislación térmica y mantenimiento edilicio en Neuquén, Cipolletti y la región."
+    },
+    "mantenimiento-flotas": {
+      "title": "Mantenimiento de Flotas, Mecánica de Camiones y Aire Acondicionado Automotor en Neuquén",
+      "description": "Mecánica liviana y pesada, mantenimiento preventivo y correctivo de flotas, electricidad del automotor y aire acondicionado de vehículos y camiones en Neuquén y Vaca Muerta."
+    }
+  }
+}
