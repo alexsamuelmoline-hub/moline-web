@@ -18,7 +18,7 @@ export default function BusinessUnitsGrid({
             Nuestras Divisiones
           </span>
           <h2 className="mt-4 font-display text-3xl font-bold text-brand-slate sm:text-4xl">
-            7 Unidades de Negocio
+            6 Unidades de Negocio
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base text-brand-slate/60">
             Cobertura integral electromecánica para la industria Oil &amp; Gas,

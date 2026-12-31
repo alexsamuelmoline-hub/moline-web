@@ -1,6 +1,7 @@
 import { useState, useCallback, useEffect } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import MusicPlayer from '@/components/MusicPlayer';
 import HomePage from '@/pages/HomePage';
 import BusinessUnitPage from '@/pages/BusinessUnitPage';
 import { businessUnits } from '@/data/businessUnits';
@@ -116,6 +117,7 @@ export default function App() {
         )}
       </div>
       <Footer onNavigate={navigateHome} />
+      <MusicPlayer />
     </div>
   );
 }

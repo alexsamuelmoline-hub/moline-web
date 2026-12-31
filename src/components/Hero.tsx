@@ -6,7 +6,7 @@ interface HeroProps {
 }
 
 const metrics = [
-  { icon: Layers, value: '7', label: 'Unidades de Negocio' },
+  { icon: Layers, value: '6', label: 'Unidades de Negocio' },
   { icon: MapPin, value: '200 km', label: 'Cobertura desde Neuquén' },
   { icon: Clock, value: '24/7', label: 'Respuesta Operativa' },
   { icon: Factory, value: 'Vaca Muerta', label: 'Experiencia en Oil & Gas' },
@@ -52,9 +52,8 @@ export default function Hero({ onNavigate }: HeroProps) {
 
           {/* Subtitle */}
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70 animate-fade-in-up">
-            Climatización, electromecánica, energía solar, automatización y
-            mecánica liviana y pesada de flotas para Oil &amp; Gas, comercios,
-            hoteles y hogares.
+            Climatización, refrigeración, electromecánica, energía solar y
+            automatización para Oil &amp; Gas, comercios, hoteles y hogares.
           </p>
 
           {/* CTAs */}

@@ -1,7 +1,7 @@
 {
   "home": {
     "title": "Moliné Electromecánica | Climatización, Electricidad y Energía Solar en Neuquén",
-    "description": "Empresa electromecánica en Neuquén: climatización y refrigeración (rooftop, split, VRF), instalaciones eléctricas, energía solar, automatización y mantenimiento de flotas. Servicio en Neuquén, Cipolletti, Plottier, Centenario, Allen, General Roca, Añelo y Vaca Muerta."
+    "description": "Empresa electromecánica en Neuquén: climatización y refrigeración (rooftop, split, VRF), instalaciones eléctricas, energía solar y automatización. Servicio en Neuquén, Cipolletti, Plottier, Centenario, Allen, General Roca, Añelo y Vaca Muerta."
   },
   "units": {
     "electromecanica": {
@@ -27,10 +27,6 @@
     "construccion": {
       "title": "Construcción, Estructuras Metálicas y Mantenimiento Civil en Neuquén | Moliné",
       "description": "Obras de construcción, estructuras metálicas, techos de chapa, aislación térmica y mantenimiento edilicio en Neuquén, Cipolletti y la región."
-    },
-    "mantenimiento-flotas": {
-      "title": "Mantenimiento de Flotas, Mecánica de Camiones y Aire Acondicionado Automotor en Neuquén",
-      "description": "Mecánica liviana y pesada, mantenimiento preventivo y correctivo de flotas, electricidad del automotor y aire acondicionado de vehículos y camiones en Neuquén y Vaca Muerta."
     }
   }
 }
