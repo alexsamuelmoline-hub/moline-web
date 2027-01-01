@@ -18,7 +18,10 @@ export default function Header({ onNavigate }: HeaderProps) {
 
   const handleNavClick = (href: string) => {
     setMobileOpen(false);
-    if (href === '#inicio') {
+    if (href.startsWith('/')) {
+      window.history.pushState(null, '', href);
+      window.dispatchEvent(new PopStateEvent('popstate'));
+    } else if (href === '#inicio') {
       onNavigate('home');
     } else {
       onNavigate('home', href);

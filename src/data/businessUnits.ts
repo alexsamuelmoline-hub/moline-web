@@ -198,5 +198,6 @@ export const NAV_LINKS = [
   { label: 'Servicios', href: '#servicios' },
   { label: 'Calculador HVAC', href: '#calculadora' },
   { label: 'Partners', href: '#partners' },
+  { label: 'Escuela de Oficios', href: '/escuela-de-oficios' },
   { label: 'Contacto', href: '#contacto' },
 ];

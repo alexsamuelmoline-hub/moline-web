@@ -4,11 +4,13 @@ import Footer from '@/components/Footer';
 import MusicPlayer from '@/components/MusicPlayer';
 import HomePage from '@/pages/HomePage';
 import BusinessUnitPage from '@/pages/BusinessUnitPage';
+import EscuelaPage from '@/pages/EscuelaPage';
 import { businessUnits } from '@/data/businessUnits';
-import { SITE_URL, homeSeo, unitSeo } from '@/data/seo';
+import { SITE_URL, homeSeo, unitSeo, pageSeo } from '@/data/seo';
 
 type Route =
   | { page: 'home' }
+  | { page: 'escuela' }
   | { page: 'unit'; unitId: number };
 
 function parseLocation(): Route {
@@ -22,6 +24,7 @@ function parseLocation(): Route {
       return { page: 'unit', unitId: unit.id };
     }
   }
+  if (/^\/escuela-de-oficios\/?$/.test(window.location.pathname)) return { page: 'escuela' };
   const m = window.location.pathname.match(/^\/unidad\/([^/]+)\/?$/);
   if (m) {
     const key = decodeURIComponent(m[1]);
@@ -47,6 +50,11 @@ function applySeo(route: Route) {
       description = unitSeo[unit.slug].description;
       url = `${SITE_URL}/unidad/${unit.slug}`;
     }
+  }
+  if (route.page === 'escuela' && pageSeo['escuela-de-oficios']) {
+    title = pageSeo['escuela-de-oficios'].title;
+    description = pageSeo['escuela-de-oficios'].description;
+    url = `${SITE_URL}/escuela-de-oficios`;
   }
   document.title = title;
   setMeta('meta[name="description"]', 'content', description);
@@ -104,7 +112,9 @@ export default function App() {
     <div className="flex min-h-screen flex-col">
       <Header onNavigate={navigateHome} />
       <div className="flex-1">
-        {route.page === 'home' ? (
+        {route.page === 'escuela' ? (
+          <EscuelaPage onNavigateHome={navigateHomeFromUnit} />
+        ) : route.page === 'home' ? (
           <HomePage
             onNavigate={navigateHome}
             onNavigateUnit={navigateUnit}
